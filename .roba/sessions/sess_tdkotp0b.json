@@ -1,0 +1,26 @@
+{
+  "sessionId": "sess_tdkotp0b",
+  "fullHistory": [
+    {
+      "role": "user",
+      "content": "Give a brief, friendly welcome overview of what you can help with in this project. Use markdown with emoji section headers. Cover: Poses & Movement, Physics Simulation, Joint & Hand Control, and Code & Controls. Never use the word \"Animations\" — always say \"Physics Simulation\" instead. Keep it concise around 8–10 lines."
+    },
+    {
+      "role": "assistant",
+      "content": "## 👋 Welcome to Your Roba Studio Project  \n\n### 🤸‍♀️ Poses & Movement  \nI can help you set joint angles, create wave or walk poses, and fine‑tune limb trajectories for the Unitree G1.\n\n### 🧩 Physics Simulation  \nNeed realistic gravity, contact friction, or custom solver settings? I’ll adjust MuJoCo options so the robot behaves naturally.\n\n### 🤖 Joint & Hand Control  \nFrom shoulder rolls to fingertip curls, I’ll map `data.ctrl` indices to the correct joints and explain the direction conventions.\n\n### 💻 Code & Controls  \nI can write or edit JavaScript that drives the robot, add keyboard shortcuts, and integrate new sensors or actuators into the simulation.  "
+    }
+  ],
+  "agentHistory": [
+    {
+      "role": "user",
+      "content": "Give a brief, friendly welcome overview of what you can help with in this project. Use markdown with emoji section headers. Cover: Poses & Movement, Physics Simulation, Joint & Hand Control, and Code & Controls. Never use the word \"Animations\" — always say \"Physics Simulation\" instead. Keep it concise around 8–10 lines."
+    },
+    {
+      "role": "assistant",
+      "content": "## 👋 Welcome to Your Roba Studio Project  \n\n### 🤸‍♀️ Poses & Movement  \nI can help you set joint angles, create wave or walk poses, and fine‑tune limb trajectories for the Unitree G1.\n\n### 🧩 Physics Simulation  \nNeed realistic gravity, contact friction, or custom solver settings? I’ll adjust MuJoCo options so the robot behaves naturally.\n\n### 🤖 Joint & Hand Control  \nFrom shoulder rolls to fingertip curls, I’ll map `data.ctrl` indices to the correct joints and explain the direction conventions.\n\n### 💻 Code & Controls  \nI can write or edit JavaScript that drives the robot, add keyboard shortcuts, and integrate new sensors or actuators into the simulation.  "
+    }
+  ],
+  "compressionCount": 0,
+  "workspaceRoot": "/home/robacrh/roba/roba-laravel/repos/faridhossainrd/my-mujoco-sim-1779726254",
+  "savedAt": 1779727329061
+}
