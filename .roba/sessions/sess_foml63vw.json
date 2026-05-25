@@ -1,0 +1,26 @@
+{
+  "sessionId": "sess_foml63vw",
+  "fullHistory": [
+    {
+      "role": "user",
+      "content": "Give a brief, friendly welcome overview of what you can help with in this project. Use markdown with emoji section headers. Cover what the user can do: poses & movement, physics simulation, joint & hand control, and code & controls. Never use the word \"Animations\" — always say \"Physics Simulation\" instead. Keep it concise, around 8–10 lines."
+    },
+    {
+      "role": "assistant",
+      "content": "## 👋 Welcome to Your Roba Studio Project!  \n\n### 🤖 Poses & Movement  \n- Set joint angles in `data.ctrl` to pose the Unitree G1 or any robot.  \n- Use the provided index map to control legs, waist, arms, and fingers.\n\n### 🌍 Physics Simulation  \n- Run realistic MuJoCo physics with gravity, contacts, and joint limits.  \n- Tune simulation parameters (`<option>` tags) for stability or speed.\n\n### 🦾 Joint & Hand Control  \n- Directly command each joint (e.g., shoulder pitch, elbow, wrist).  \n- Manipulate finger indices for left‑hand closing (negative) and right‑hand closing (positive).\n\n### 💻 Code & Controls  \n- Edit `src/main.js` (or your custom script) to apply time‑varying controls.  \n- Add new actuators, sensors, or custom UI callbacks to drive the robot.  \n\nFeel free to ask for pose examples, physics tweaks, or code‑level help—happy building!"
+    }
+  ],
+  "agentHistory": [
+    {
+      "role": "user",
+      "content": "Give a brief, friendly welcome overview of what you can help with in this project. Use markdown with emoji section headers. Cover what the user can do: poses & movement, physics simulation, joint & hand control, and code & controls. Never use the word \"Animations\" — always say \"Physics Simulation\" instead. Keep it concise, around 8–10 lines."
+    },
+    {
+      "role": "assistant",
+      "content": "## 👋 Welcome to Your Roba Studio Project!  \n\n### 🤖 Poses & Movement  \n- Set joint angles in `data.ctrl` to pose the Unitree G1 or any robot.  \n- Use the provided index map to control legs, waist, arms, and fingers.\n\n### 🌍 Physics Simulation  \n- Run realistic MuJoCo physics with gravity, contacts, and joint limits.  \n- Tune simulation parameters (`<option>` tags) for stability or speed.\n\n### 🦾 Joint & Hand Control  \n- Directly command each joint (e.g., shoulder pitch, elbow, wrist).  \n- Manipulate finger indices for left‑hand closing (negative) and right‑hand closing (positive).\n\n### 💻 Code & Controls  \n- Edit `src/main.js` (or your custom script) to apply time‑varying controls.  \n- Add new actuators, sensors, or custom UI callbacks to drive the robot.  \n\nFeel free to ask for pose examples, physics tweaks, or code‑level help—happy building!"
+    }
+  ],
+  "compressionCount": 0,
+  "workspaceRoot": "/home/robacrh/roba/roba-laravel/repos/faridhossainrd/my-mujoco-sim-1779726254",
+  "savedAt": 1779726288910
+}
